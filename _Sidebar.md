@@ -1,1 +1,1 @@
-a
+(Example)[http://example.com]
