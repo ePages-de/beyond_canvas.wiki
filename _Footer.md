@@ -1,0 +1,3 @@
+---
+
+[Footer](http://example.com)
