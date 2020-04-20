@@ -1,14 +1,16 @@
-Beyond Canvas comes with different layouts you can use on your app.
+Beyond Canvas comes with different layouts you can use for your app.
 
-Here you can find a list of all available layouts, use cases and an example image:
+Here's a list of all available layouts, use cases for the respective layout, and an example image:
 
 | Layout | Description | Use cases | Example
 |-|-|-|-|
-| `public` | <ul><li>If `public_logo` is set on the [initializer file](Initializer), it is displayed in the top of the card</li><li>`width: 94%; max-width: 531px;`</li></ul> | <ul><li>Views where the user is not logged in</li></ul> | [Example image](images/layouts/public.png) |
+| `public` | <ul><li>If `public_logo` is set in the [initializer file](Initializer), the logo is displayed on the top of the card</li><li>`width: 94%; max-width: 531px;`</li></ul> | <ul><li>Views where the user is not logged in</li></ul> | [Example image](images/layouts/public.png) |
 
-You can set the layout you want to use in the controller itself just adding `layout beyond_canvas/<your-prefered-layout>`.
+You can set the layout you'd like to use in the controller itself by adding `layout beyond_canvas/<your-preferred-layout>`.
 
-In the following example we are setting the `beyond_canvas/public` layout to the `ApplicationController` so all controllers inheriting from `ApplicationController` will use the same layout.
+Here's an example:
+
+We are setting the `beyond_canvas/public` layout for the `ApplicationController` so all controllers inheriting from `ApplicationController` will use the same layout.
 
 ```ruby
 class ApplicationController < ActionController::Base
