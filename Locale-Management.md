@@ -26,7 +26,7 @@ module YourAppName
 end
 ```
 
-If you'd like to display custom values for the locales, add the respective translations values to your locale files as follows:
+If you'd like to display custom values for the locales, add the respective translation values to your locale files as follows:
 
 ```yml
 # config/locales/de.yml
