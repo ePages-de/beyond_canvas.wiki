@@ -1,6 +1,6 @@
 Welcome to the Beyond Canvas Wiki!
 
-This wiki will provide you with lots of additional information about Beyond Canvas.
+This wiki will provide you with additional information about Beyond Canvas.
 
 * [Installation](https://github.com/ePages-de/beyond_canvas#Installation)
 * Configuration
