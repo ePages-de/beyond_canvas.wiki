@@ -2,7 +2,7 @@ The following list includes all customizable options that the initializer file c
 
 | Option | Description | Default |
 |-|-|-|
-| `site_title` | The title that is displayed on the main layout. | `<%= Rails.application.class.name.split("::").first.humanize %>` |
+| `site_title` | The title that is displayed on the main layout. | Humanized application class name |
 | `site_logo` | An optional image to be displayed instead of `site_title`. | `nil` |
 | `favicon` | The favicon of the site. | `nil` |
 | `register_stylesheet` | Extra stylesheet files to be loaded. | `beyond_canvas.css` |

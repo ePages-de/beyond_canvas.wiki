@@ -4,6 +4,6 @@ If you'd like to make use of the Beyond Canvas form builder, add `builder: Beyon
 
 ```ruby
 <%= form_for @resource, builder: BeyondCanvas::FormBuilder do |f| %>
-# ...
+  # ...
 <% end %>
 ```
