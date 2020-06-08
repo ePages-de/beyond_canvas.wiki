@@ -2,7 +2,7 @@ Beyond Canvas' form fields support some extended attributes to facilitate the cr
 
 Here you can find a list of all input fields that are included in Beyond Canvas and the extended custom attributes or custom data attributes they support:
 
-### `email_field`, `text_field`, `number_field`, `password_field`, `file_field`, `check_box`, `radio_button`
+## email_field, text_field, number_field, password_field, file_field, check_box, radio_button
 
 | Custom attribute | Description | Default |
 |-|-|-|
@@ -25,7 +25,7 @@ Here you can find a list of all input fields that are included in Beyond Canvas 
 <%= f.radio_button :stock, 30, label: '30 items' %>
 ```
 
-### `file_field`
+## file_field
 
 | Custom data attribute | Description | Default |
 |-|-|-|
