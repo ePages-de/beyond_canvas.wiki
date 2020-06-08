@@ -1,5 +1,3 @@
-## Installation
-
 The locale management is an _out of the box_ feature of Beyond Canvas.
 
 If you have `I18n` installed and more than one locale set in the `available_locales` attribute, the locale switch dropdown will be automatically displayed on all views using a Beyond Canvas layout.

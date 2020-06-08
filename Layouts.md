@@ -4,18 +4,20 @@ These are all available layouts, use cases for the respective layout, and an exa
 
 | Layout | Description | Use cases | Example
 |-|-|-|-|
-| `public` | <ul><li>If `public_logo` is set in the [initializer file](Initializer), the logo is displayed on the top of the card</li><li>`width: 94%; max-width: 531px;`</li></ul> | <ul><li>Views where the user is not logged in</li></ul> | [Example image](images/layouts/public.png) |
+| `public` | <ul><li>If `site_logo` is set in the [initializer file][initializer file], the logo is displayed on the top of the card</li><li>`width: 94%; max-width: 531px;`</li></ul> | <ul><li>Views where the user is not logged in</li></ul> | [Example image](images/layouts/public.png) |
 
-**Note**: Currently, only the `public` layout is available but we will extend this list in the future. 
+**Note**: Currently, only the `public` layout is available but we will extend this list in the future.
 
 You can set the layout you'd like to use in the controller itself by adding `layout beyond_canvas/<your-preferred-layout>`.
 
-Here's an example:
-
-We are setting the `beyond_canvas/public` layout for the `ApplicationController` so all controllers inheriting from `ApplicationController` will use the same layout.
+#### Example:
 
 ```ruby
 class ApplicationController < ActionController::Base
   layout 'beyond_canvas/public'
 end
 ```
+
+> We are setting the `beyond_canvas/public` layout for the `ApplicationController` so all controllers inheriting from `ApplicationController` will use the same layout.
+
+[initializer file]: Beyond-Canvas-Initializer
