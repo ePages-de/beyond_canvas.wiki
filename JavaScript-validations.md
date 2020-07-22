@@ -4,6 +4,10 @@ Here's how you can do so in case you are using the _jQuery Validation Plugin_:
 
 ```js
 $('#myform').validate({
-  errorClass: 'input__error'
+  errorClass: 'input__error',
+  invalidHandler: function () {
+    hideSpinner();
+    enableActionElements();
+  }
 });
 ```
