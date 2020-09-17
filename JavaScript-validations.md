@@ -7,7 +7,7 @@ $('#myform').validate({
   errorClass: 'input__error',
   invalidHandler: function () {
     hideSpinner();
-    enableActionElements();
+    $.restoreActionElements();
   }
 });
 ```
