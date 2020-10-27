@@ -4,8 +4,14 @@ Here you can find a list of all input fields that are included in Beyond Canvas 
 
 <!-- check_box -->
 
+### check_box
+
+![checkbox_unchecked](images/input_fields/checkbox_unchecked.png)
+
+![checkbox_checked](images/input_fields/checkbox_checked.png)
+
 <details>
-  <summary>check_box</summary>
+  <summary>More info</summary>
 
   | Custom attribute | Description | Default |
   |-|-|-|
@@ -18,15 +24,17 @@ Here you can find a list of all input fields that are included in Beyond Canvas 
   <%= f.check_box :terms_and_conditions, label: 'I accept the terms and conditions' %>
   ```
 
-  ![checkbox_unchecked](images/input_fields/checkbox_unchecked.png)
 
-  ![checkbox_checked](images/input_fields/checkbox_checked.png)
 </details>
 
 <!-- email_field -->
 
+### email_field
+
+![email_field](images/input_fields/email_field.png)
+
 <details>
-  <summary>email_field</summary>
+  <summary>More info</summary>
 
   | Custom attribute | Description | Default |
   |-|-|-|
@@ -38,14 +46,16 @@ Here you can find a list of all input fields that are included in Beyond Canvas 
   ```ruby
   <%= f.email_field :email, label: 'Your email' %>
   ```
-
-  ![email_field](images/input_fields/email_field.png)
 </details>
 
 <!-- file_field -->
 
+### file_field
+
+![file_field](images/input_fields/file_field.png)
+
 <details>
-  <summary>file_field</summary>
+  <summary>More info</summary>
 
   | Custom attribute | Description | Default |
   |-|-|-|
@@ -60,14 +70,16 @@ Here you can find a list of all input fields that are included in Beyond Canvas 
   ```ruby
   <%= f.file_field :avatar, label: 'Your avatar', hint: 'Max. 100MB', data: { button_text: 'Choose avatar', no_file_text: 'No avatar chosen' } %>
   ```
-
-  ![file_field](images/input_fields/file_field.png)
 </details>
 
 <!-- number_field -->
 
+### number_field
+
+![number_field](images/input_fields/number_field.png)
+
 <details>
-  <summary>number_field</summary>
+  <summary>More info</summary>
 
   | Custom attribute | Description | Default |
   |-|-|-|
@@ -79,14 +91,16 @@ Here you can find a list of all input fields that are included in Beyond Canvas 
   ```ruby
   <%= f.number_field :age, label: 'Your age' %>
   ```
-
-  ![number_field](images/input_fields/number_field.png)
 </details>
 
 <!-- password_field -->
 
+### password_field
+
+![password_field](images/input_fields/password_field.png)
+
 <details>
-  <summary>password_field</summary>
+  <summary>More info</summary>
 
   | Custom attribute | Description | Default |
   |-|-|-|
@@ -98,14 +112,16 @@ Here you can find a list of all input fields that are included in Beyond Canvas 
   ```ruby
   <%= f.password_field :password, label: 'Your password', hint: 'Must contain letters and numbers.' %>
   ```
-
-  ![password_field](images/input_fields/password_field.png)
 </details>
 
 <!-- radio_button -->
 
+### radio_button
+
+![radio_button](images/input_fields/radio_button.png)
+
 <details>
-  <summary>radio_button</summary>
+  <summary>More info</summary>
 
   | Custom attribute | Description | Default |
   |-|-|-|
@@ -119,14 +135,16 @@ Here you can find a list of all input fields that are included in Beyond Canvas 
   <%= f.radio_button :stock, 20, label: '20 items' %>
   <%= f.radio_button :stock, 30, label: '30 items' %>
   ```
-
-  ![radio_button](images/input_fields/radio_button.png)
 </details>
 
 <!-- text_field -->
 
+### text_field
+
+![text_field](images/input_fields/text_field.png)
+
 <details>
-  <summary>text_field</summary>
+  <summary>More info</summary>
 
   | Custom attribute | Description | Default |
   |-|-|-|
@@ -138,14 +156,16 @@ Here you can find a list of all input fields that are included in Beyond Canvas 
   ```ruby
   <%= f.text_field :name, label: 'Your name' %>
   ```
-
-  ![text_field](images/input_fields/text_field.png)
 </details>
 
 <!-- select -->
 
+### select
+
+![select](images/input_fields/select.png)
+
 <details>
-  <summary>select</summary>
+  <summary>More info</summary>
 
   | Custom attribute | Description | Default |
   |-|-|-|
@@ -157,6 +177,4 @@ Here you can find a list of all input fields that are included in Beyond Canvas 
   ```ruby
   <%= f.select :locale, options_for_select([['German', 'de-DE'], ['UK English', 'en-GB']]), {}, label: 'Select your preferred locale' %>
   ```
-
-  ![select](images/input_fields/select.png)
 <details>
