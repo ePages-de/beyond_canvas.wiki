@@ -4,7 +4,7 @@ Here you can find a list of all input fields that are included in Beyond Canvas 
 
 <!-- check_box -->
 
-### check_box
+### `check_box`
 
 ![checkbox_unchecked](images/input_fields/checkbox_unchecked.png)
 
@@ -12,6 +12,8 @@ Here you can find a list of all input fields that are included in Beyond Canvas 
 
 <details>
   <summary>More info</summary>
+
+  #### Supported custom attributes
 
   | Custom attribute | Description | Default |
   |-|-|-|
@@ -29,12 +31,14 @@ Here you can find a list of all input fields that are included in Beyond Canvas 
 
 <!-- email_field -->
 
-### email_field
+### `email_field`
 
 ![email_field](images/input_fields/email_field.png)
 
 <details>
   <summary>More info</summary>
+
+  #### Supported custom attributes
 
   | Custom attribute | Description | Default |
   |-|-|-|
@@ -52,12 +56,14 @@ Here you can find a list of all input fields that are included in Beyond Canvas 
 
 <!-- file_field -->
 
-### file_field
+### `file_field`
 
 ![file_field](images/input_fields/file_field.png)
 
 <details>
   <summary>More info</summary>
+
+  #### Supported custom attributes
 
   | Custom attribute | Description | Default |
   |-|-|-|
@@ -78,12 +84,14 @@ Here you can find a list of all input fields that are included in Beyond Canvas 
 
 <!-- number_field -->
 
-### number_field
+### `number_field`
 
 ![number_field](images/input_fields/number_field.png)
 
 <details>
   <summary>More info</summary>
+
+  #### Supported custom attributes
 
   | Custom attribute | Description | Default |
   |-|-|-|
@@ -101,12 +109,14 @@ Here you can find a list of all input fields that are included in Beyond Canvas 
 
 <!-- password_field -->
 
-### password_field
+### `password_field`
 
 ![password_field](images/input_fields/password_field.png)
 
 <details>
   <summary>More info</summary>
+
+  #### Supported custom attributes
 
   | Custom attribute | Description | Default |
   |-|-|-|
@@ -124,12 +134,14 @@ Here you can find a list of all input fields that are included in Beyond Canvas 
 
 <!-- radio_button -->
 
-### radio_button
+### `radio_button`
 
 ![radio_button](images/input_fields/radio_button.png)
 
 <details>
   <summary>More info</summary>
+
+  #### Supported custom attributes
 
   | Custom attribute | Description | Default |
   |-|-|-|
@@ -149,12 +161,14 @@ Here you can find a list of all input fields that are included in Beyond Canvas 
 
 <!-- text_field -->
 
-### text_field
+### `text_field`
 
 ![text_field](images/input_fields/text_field.png)
 
 <details>
   <summary>More info</summary>
+
+  #### Supported custom attributes
 
   | Custom attribute | Description | Default |
   |-|-|-|
@@ -172,12 +186,14 @@ Here you can find a list of all input fields that are included in Beyond Canvas 
 
 <!-- select -->
 
-### select
+### `select`
 
 ![select](images/input_fields/select.png)
 
 <details>
   <summary>More info</summary>
+
+  #### Supported custom attributes
 
   | Custom attribute | Description | Default |
   |-|-|-|
