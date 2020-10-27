@@ -2,39 +2,161 @@ Beyond Canvas' form fields support some extended attributes to facilitate the cr
 
 Here you can find a list of all input fields that are included in Beyond Canvas and the extended custom attributes or custom data attributes they support:
 
-## email_field, text_field, number_field, password_field, file_field, check_box, radio_button
+<!-- check_box -->
 
-| Custom attribute | Description | Default |
-|-|-|-|
-| `label` | Used for displaying the attribute name. Shown above the input field itself. | Field attribute name |
-| `hint` | Used for displaying extra information for the input field (e.g. Max size of a file). Displayed below the input field itself. | `nil` |
+<details>
+  <summary>check_box</summary>
 
-#### Examples:
+  | Custom attribute | Description | Default |
+  |-|-|-|
+  | `label` | Used for displaying the attribute name. Shown above the input field itself. | [Humanized](https://apidock.com/rails/String/humanize) field attribute name |
+  | `hint` | Used for displaying extra information for the input field (e.g. Max size of a file). Displayed below the input field itself. | `nil` |
 
-```ruby
-<%= f.password_field :password, label: 'Your password', hint: 'Must contain letters and numbers.' %>
-```
+  #### Example:
 
-```ruby
-<%= f.check_box :terms_and_conditions, label: 'I accept the terms and conditions' %>
-```
+  ```ruby
+  <%= f.check_box :terms_and_conditions, label: 'I accept the terms and conditions' %>
+  ```
 
-```ruby
-<%= f.radio_button :stock, 10, label: '10 items', checked: true %>
-<%= f.radio_button :stock, 20, label: '20 items' %>
-<%= f.radio_button :stock, 30, label: '30 items' %>
-```
+  ![checkbox_unchecked](images/input_fields/checkbox_unchecked.png)
 
-## file_field
+  ![checkbox_checked](images/input_fields/checkbox_checked.png)
+</details>
 
-| Custom data attribute | Description | Default |
-|-|-|-|
-| `button_text` | The text displayed on the button. | `'Choose file'` |
-| `no_file_text` | The text displayed if no file is selected. | `'No file chosen'` |
-| `multiple_selection_text` | The text displayed if multiple files are selected. `{count}` is replaced by the number of selected files. | `'{count} files selected'` |
+<!-- email_field -->
 
-#### Example:
+<details>
+  <summary>email_field</summary>
 
-```ruby
-<%= f.text_field :avatar, label: 'Your avatar', hint: 'Max. 100MB', data: { button_text: 'Choose avatar', no_file_text: 'No avatar chosen' } %>
-```
+  | Custom attribute | Description | Default |
+  |-|-|-|
+  | `label` | Used for displaying the attribute name. Shown above the input field itself. | [Humanized](https://apidock.com/rails/String/humanize) field attribute name |
+  | `hint` | Used for displaying extra information for the input field (e.g. Max size of a file). Displayed below the input field itself. | `nil` |
+
+  #### Example:
+
+  ```ruby
+  <%= f.email_field :email, label: 'Your email' %>
+  ```
+
+  ![email_field](images/input_fields/email_field.png)
+</details>
+
+<!-- file_field -->
+
+<details>
+  <summary>file_field</summary>
+
+  | Custom attribute | Description | Default |
+  |-|-|-|
+  | `label` | Used for displaying the attribute name. Shown above the input field itself. | [Humanized](https://apidock.com/rails/String/humanize) field attribute name |
+  | `hint` | Used for displaying extra information for the input field (e.g. Max size of a file). Displayed below the input field itself. | `nil` |
+  | `button_text` | The text displayed on the button. | `'Choose file'` |
+  | `no_file_text` | The text displayed if no file is selected. | `'No file chosen'` |
+  | `multiple_selection_text` | The text displayed if multiple files are selected. `{count}` is replaced by the number of selected files. | `'{count} files selected'` |
+
+  #### Example:
+
+  ```ruby
+  <%= f.file_field :avatar, label: 'Your avatar', hint: 'Max. 100MB', data: { button_text: 'Choose avatar', no_file_text: 'No avatar chosen' } %>
+  ```
+
+  ![file_field](images/input_fields/file_field.png)
+</details>
+
+<!-- number_field -->
+
+<details>
+  <summary>number_field</summary>
+
+  | Custom attribute | Description | Default |
+  |-|-|-|
+  | `label` | Used for displaying the attribute name. Shown above the input field itself. | [Humanized](https://apidock.com/rails/String/humanize) field attribute name |
+  | `hint` | Used for displaying extra information for the input field (e.g. Max size of a file). Displayed below the input field itself. | `nil` |
+
+  #### Example:
+
+  ```ruby
+  <%= f.number_field :age, label: 'Your age' %>
+  ```
+
+  ![number_field](images/input_fields/number_field.png)
+</details>
+
+<!-- password_field -->
+
+<details>
+  <summary>password_field</summary>
+
+  | Custom attribute | Description | Default |
+  |-|-|-|
+  | `label` | Used for displaying the attribute name. Shown above the input field itself. | [Humanized](https://apidock.com/rails/String/humanize) field attribute name |
+  | `hint` | Used for displaying extra information for the input field (e.g. Max size of a file). Displayed below the input field itself. | `nil` |
+
+  #### Example:
+
+  ```ruby
+  <%= f.password_field :password, label: 'Your password', hint: 'Must contain letters and numbers.' %>
+  ```
+
+  ![password_field](images/input_fields/password_field.png)
+</details>
+
+<!-- radio_button -->
+
+<details>
+  <summary>radio_button</summary>
+
+  | Custom attribute | Description | Default |
+  |-|-|-|
+  | `label` | Used for displaying the attribute name. Shown above the input field itself. | [Humanized](https://apidock.com/rails/String/humanize) field attribute name |
+  | `hint` | Used for displaying extra information for the input field (e.g. Max size of a file). Displayed below the input field itself. | `nil` |
+
+  #### Example:
+
+  ```ruby
+  <%= f.radio_button :stock, 10, label: '10 items', checked: true %>
+  <%= f.radio_button :stock, 20, label: '20 items' %>
+  <%= f.radio_button :stock, 30, label: '30 items' %>
+  ```
+
+  ![radio_button](images/input_fields/radio_button.png)
+</details>
+
+<!-- text_field -->
+
+<details>
+  <summary>text_field</summary>
+
+  | Custom attribute | Description | Default |
+  |-|-|-|
+  | `label` | Used for displaying the attribute name. Shown above the input field itself. | [Humanized](https://apidock.com/rails/String/humanize) field attribute name |
+  | `hint` | Used for displaying extra information for the input field (e.g. Max size of a file). Displayed below the input field itself. | `nil` |
+
+  #### Example:
+
+  ```ruby
+  <%= f.text_field :name, label: 'Your name' %>
+  ```
+
+  ![text_field](images/input_fields/text_field.png)
+</details>
+
+<!-- select -->
+
+<details>
+  <summary>select</summary>
+
+  | Custom attribute | Description | Default |
+  |-|-|-|
+  | `label` | Used for displaying the attribute name. Shown above the input field itself. | [Humanized](https://apidock.com/rails/String/humanize) field attribute name |
+  | `hint` | Used for displaying extra information for the input field (e.g. Max size of a file). Displayed below the input field itself. | `nil` |
+
+  #### Example:
+
+  ```ruby
+  <%= f.select :locale, options_for_select([['German', 'de-DE'], ['UK English', 'en-GB']]), {}, label: 'Select your preferred locale' %>
+  ```
+
+  ![select](images/input_fields/select.png)
+<details>
