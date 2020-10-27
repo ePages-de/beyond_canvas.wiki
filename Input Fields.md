@@ -23,9 +23,9 @@ Here you can find a list of all input fields that are included in Beyond Canvas 
   ```ruby
   <%= f.check_box :terms_and_conditions, label: 'I accept the terms and conditions' %>
   ```
-
-
 </details>
+
+---
 
 <!-- email_field -->
 
@@ -47,6 +47,8 @@ Here you can find a list of all input fields that are included in Beyond Canvas 
   <%= f.email_field :email, label: 'Your email' %>
   ```
 </details>
+
+---
 
 <!-- file_field -->
 
@@ -72,6 +74,8 @@ Here you can find a list of all input fields that are included in Beyond Canvas 
   ```
 </details>
 
+---
+
 <!-- number_field -->
 
 ### number_field
@@ -93,6 +97,8 @@ Here you can find a list of all input fields that are included in Beyond Canvas 
   ```
 </details>
 
+---
+
 <!-- password_field -->
 
 ### password_field
@@ -113,6 +119,8 @@ Here you can find a list of all input fields that are included in Beyond Canvas 
   <%= f.password_field :password, label: 'Your password', hint: 'Must contain letters and numbers.' %>
   ```
 </details>
+
+---
 
 <!-- radio_button -->
 
@@ -137,6 +145,8 @@ Here you can find a list of all input fields that are included in Beyond Canvas 
   ```
 </details>
 
+---
+
 <!-- text_field -->
 
 ### text_field
@@ -157,6 +167,8 @@ Here you can find a list of all input fields that are included in Beyond Canvas 
   <%= f.text_field :name, label: 'Your name' %>
   ```
 </details>
+
+---
 
 <!-- select -->
 
