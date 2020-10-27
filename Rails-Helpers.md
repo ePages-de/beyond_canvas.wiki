@@ -80,3 +80,22 @@
   ![notice_error](images/rails_helpers/notice_error.png)
 </details>
 
+## Other helpers
+
+<!-- logo_image_tag -->
+
+<details>
+  <summary>logo_image_tag</summary>
+
+  Uses `inline_svg_tag` or `image_tag` depending on the image format. It also adds `class: 'logo'` and `alt: 'logo'` attributes.
+
+  #### Example:
+
+  ```ruby
+  <%= logo_image_tag 'logo.svg' %>
+  ```
+
+  ```ruby
+  <%= logo_image_tag 'logo.png' %>
+  ```
+</details>
