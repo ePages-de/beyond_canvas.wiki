@@ -14,9 +14,8 @@ This wiki will provide you with additional information about Beyond Canvas.
   * [Form Builder][Form Builder]
   * [Input Fields][Input Fields]
   * [JavaScript Validations][JavaScript Validations]
-* How-To articles
-  * [How to validate the app installation request][How to validate the app installation request]
-  * [How to create a form with Beyond Canvas styles][How to create a form with Beyond Canvas styles]
+* [How-To articles][How To Articles]
+
 
 [Installation]: https://github.com/ePages-de/beyond_canvas#Installation
 
@@ -31,5 +30,4 @@ This wiki will provide you with additional information about Beyond Canvas.
 [Input Fields]: Input-Fields
 [JavaScript Validations]: JavaScript-Validations
 
-[How to validate the app installation request]: How-to-validate-the-app-installation-request
-[How to create a form with Beyond Canvas styles]: How-to-create-a-form-with-Beyond-Canvas-styles
+[How To Articles]: How-To-Articles

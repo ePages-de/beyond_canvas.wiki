@@ -11,7 +11,7 @@
   * **[Form Builder][Form Builder]**
   * **[Input Fields][Input Fields]**
   * **[JavaScript Validations][JavaScript Validations]**
-* **How-To articles**
+* [How-To articles][How To Articles]
   * **[How to validate the app installation request][How to validate the app installation request]**
   * **[How to create a form with Beyond Canvas styles][How to create a form with Beyond Canvas styles]**
 
@@ -29,5 +29,4 @@
 [Input Fields]: Input-Fields
 [JavaScript Validations]: JavaScript-Validations
 
-[How to validate the app installation request]: How-to-validate-the-app-installation-request
-[How to create a form with Beyond Canvas styles]: How-to-create-a-form-with-Beyond-Canvas-styles
+[How To Articles]: How-To-Articles
