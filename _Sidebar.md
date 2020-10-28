@@ -12,8 +12,6 @@
   * **[Input Fields][Input Fields]**
   * **[JavaScript Validations][JavaScript Validations]**
 * [How-To articles][How To Articles]
-  * **[How to validate the app installation request][How to validate the app installation request]**
-  * **[How to create a form with Beyond Canvas styles][How to create a form with Beyond Canvas styles]**
 
 [Home]: Home
 [Installation]: https://github.com/ePages-de/beyond_canvas#Installation
