@@ -28,6 +28,8 @@ This wiki will provide you with additional information about Beyond Canvas.
 [Locale management]: Locale-Management
 
 [Layouts]: Layouts
+[Rails helpers]: Rails-Helpers
+[CSS Components]: CSS-Components
 [Style Customization]: Style-Customization
 
 [Form Builder]: Form-Builder
