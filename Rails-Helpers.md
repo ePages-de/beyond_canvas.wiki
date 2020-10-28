@@ -2,8 +2,12 @@
 
 <!-- notice_success -->
 
+### `notice_success`
+
+![notice_success](images/rails_helpers/notice_success.png)
+
 <details>
-  <summary>notice_success</summary>
+  <summary>More info</summary>
 
   #### Example:
 
@@ -17,13 +21,18 @@
   <% end %>
   ```
 
-  ![notice_success](images/rails_helpers/notice_success.png)
 </details>
+
+---
 
 <!-- notice_info -->
 
+### `notice_success`
+
+![notice_info](images/rails_helpers/notice_info.png)
+
 <details>
-  <summary>notice_info</summary>
+  <summary>More info</summary>
 
   #### Example:
 
@@ -36,14 +45,18 @@
     Lorem ipsum dolor sit amet, consectetur adipiscing elit.
   <% end %>
   ```
-
-  ![notice_info](images/rails_helpers/notice_info.png)
 </details>
+
+---
 
 <!-- notice_warning -->
 
+### `notice_warning`
+
+![notice_warning](images/rails_helpers/notice_warning.png)
+
 <details>
-  <summary>notice_warning</summary>
+  <summary>More info</summary>
 
   #### Example:
 
@@ -56,14 +69,18 @@
     Lorem ipsum dolor sit amet, consectetur adipiscing elit.
   <% end %>
   ```
-
-  ![notice_warning](images/rails_helpers/notice_warning.png)
 </details>
+
+---
 
 <!-- notice_error -->
 
+### `notice_error`
+
+![notice_error](images/rails_helpers/notice_error.png)
+
 <details>
-  <summary>notice_error</summary>
+  <summary>More info</summary>
 
   #### Example:
 
@@ -76,16 +93,16 @@
     Lorem ipsum dolor sit amet, consectetur adipiscing elit.
   <% end %>
   ```
-
-  ![notice_error](images/rails_helpers/notice_error.png)
 </details>
 
 ## Other helpers
 
 <!-- logo_image_tag -->
 
+### `logo_image_tag`
+
 <details>
-  <summary>logo_image_tag</summary>
+  <summary>More info</summary>
 
   Uses `inline_svg_tag` or `image_tag` depending on the image format. It also adds `class: 'logo'` and `alt: 'logo'` attributes.
 

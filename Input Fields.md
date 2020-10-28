@@ -20,7 +20,7 @@ Here you can find a list of all input fields that are included in Beyond Canvas 
   | `label` | Used for displaying the attribute name. Shown above the input field itself. | [Humanized](https://apidock.com/rails/String/humanize) field attribute name |
   | `hint` | Used for displaying extra information for the input field (e.g. Max size of a file). Displayed below the input field itself. | `nil` |
 
-  #### Example:
+  #### Code example:
 
   ```ruby
   <%= f.check_box :terms_and_conditions, label: 'I accept the terms and conditions' %>
@@ -45,7 +45,7 @@ Here you can find a list of all input fields that are included in Beyond Canvas 
   | `label` | Used for displaying the attribute name. Shown above the input field itself. | [Humanized](https://apidock.com/rails/String/humanize) field attribute name |
   | `hint` | Used for displaying extra information for the input field (e.g. Max size of a file). Displayed below the input field itself. | `nil` |
 
-  #### Example:
+  #### Code example:
 
   ```ruby
   <%= f.email_field :email, label: 'Your email' %>
@@ -73,7 +73,7 @@ Here you can find a list of all input fields that are included in Beyond Canvas 
   | `no_file_text` | The text displayed if no file is selected. | `'No file chosen'` |
   | `multiple_selection_text` | The text displayed if multiple files are selected. `{count}` is replaced by the number of selected files. | `'{count} files selected'` |
 
-  #### Example:
+  #### Code example:
 
   ```ruby
   <%= f.file_field :avatar, label: 'Your avatar', hint: 'Max. 100MB', data: { button_text: 'Choose avatar', no_file_text: 'No avatar chosen' } %>
@@ -98,7 +98,7 @@ Here you can find a list of all input fields that are included in Beyond Canvas 
   | `label` | Used for displaying the attribute name. Shown above the input field itself. | [Humanized](https://apidock.com/rails/String/humanize) field attribute name |
   | `hint` | Used for displaying extra information for the input field (e.g. Max size of a file). Displayed below the input field itself. | `nil` |
 
-  #### Example:
+  #### Code example:
 
   ```ruby
   <%= f.number_field :age, label: 'Your age' %>
@@ -123,7 +123,7 @@ Here you can find a list of all input fields that are included in Beyond Canvas 
   | `label` | Used for displaying the attribute name. Shown above the input field itself. | [Humanized](https://apidock.com/rails/String/humanize) field attribute name |
   | `hint` | Used for displaying extra information for the input field (e.g. Max size of a file). Displayed below the input field itself. | `nil` |
 
-  #### Example:
+  #### Code example:
 
   ```ruby
   <%= f.password_field :password, label: 'Your password', hint: 'Must contain letters and numbers.' %>
@@ -148,7 +148,7 @@ Here you can find a list of all input fields that are included in Beyond Canvas 
   | `label` | Used for displaying the attribute name. Shown above the input field itself. | [Humanized](https://apidock.com/rails/String/humanize) field attribute name |
   | `hint` | Used for displaying extra information for the input field (e.g. Max size of a file). Displayed below the input field itself. | `nil` |
 
-  #### Example:
+  #### Code example:
 
   ```ruby
   <%= f.radio_button :stock, 10, label: '10 items', checked: true %>
@@ -175,7 +175,7 @@ Here you can find a list of all input fields that are included in Beyond Canvas 
   | `label` | Used for displaying the attribute name. Shown above the input field itself. | [Humanized](https://apidock.com/rails/String/humanize) field attribute name |
   | `hint` | Used for displaying extra information for the input field (e.g. Max size of a file). Displayed below the input field itself. | `nil` |
 
-  #### Example:
+  #### Code example:
 
   ```ruby
   <%= f.text_field :name, label: 'Your name' %>
@@ -200,9 +200,9 @@ Here you can find a list of all input fields that are included in Beyond Canvas 
   | `label` | Used for displaying the attribute name. Shown above the input field itself. | [Humanized](https://apidock.com/rails/String/humanize) field attribute name |
   | `hint` | Used for displaying extra information for the input field (e.g. Max size of a file). Displayed below the input field itself. | `nil` |
 
-  #### Example:
+  #### Code example:
 
   ```ruby
   <%= f.select :locale, options_for_select([['German', 'de-DE'], ['UK English', 'en-GB']]), {}, label: 'Select your preferred locale' %>
   ```
-<details>
+</details>
