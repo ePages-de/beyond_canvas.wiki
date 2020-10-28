@@ -11,7 +11,7 @@
   * **[Form Builder][Form Builder]**
   * **[Input Fields][Input Fields]**
   * **[JavaScript Validations][JavaScript Validations]**
-* [How-To articles][How To Articles]
+* **[How-To articles][How To Articles]**
 
 [Home]: Home
 [Installation]: https://github.com/ePages-de/beyond_canvas#Installation
