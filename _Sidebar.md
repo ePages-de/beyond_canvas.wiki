@@ -5,8 +5,12 @@
   * **[Beyond Api Initializer][Beyond Api Initializer]**
   * **[Locale management][Locale management]**
 * **Customization**
-  * **[Layouts][Layouts]**
-  * **[Style Customization][Style Customization]**
+  * **Rails**
+    * **[Layouts][Layouts]**
+    * **[Rails helpers][Rails helpers]**
+  * **CSS**
+    * **[CSS Components][CSS Components]**
+    * **[Style Customization][Style Customization]**
 * **Forms**
   * **[Form Builder][Form Builder]**
   * **[Input Fields][Input Fields]**
@@ -21,6 +25,8 @@
 [Locale management]: Locale-Management
 
 [Layouts]: Layouts
+[Rails helpers]: Rails-Helpers
+[CSS Components]: CSS-Components
 [Style Customization]: Style-Customization
 
 [Form Builder]: Form-Builder
