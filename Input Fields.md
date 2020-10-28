@@ -1,4 +1,4 @@
-Beyond Canvas' form fields support some extended attributes to facilitate the creation of forms. These custom attributes and custom data attributes can be combined with other regular attributes, such us `class`.
+[`BeyondCanvas::FormBuilder`](Form-Builder)' form fields support some extended attributes to facilitate the creation of forms. These custom attributes and custom data attributes can be combined with other regular attributes, such us `class`.
 
 Here you can find a list of all input fields that are included in Beyond Canvas and the extended custom attributes or custom data attributes they support:
 
