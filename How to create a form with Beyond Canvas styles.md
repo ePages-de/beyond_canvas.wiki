@@ -1,4 +1,4 @@
-Firts of all, you'll need to make your controller use some of the [layouts][layouts] provided by Beyond Canvas:
+First of all, you'll need to make your controller use some of the [layouts][layouts] provided by Beyond Canvas:
 
 ```ruby
 class UsersController < ApplicationController
