@@ -43,3 +43,16 @@ en:
     de: German
     en: English
 ```
+
+The previous configuration will generate the following `html` code:
+
+```html
+<form action="/locale" accept-charset="UTF-8" method="post">
+  <input type="hidden" name="_method" value="put">
+
+  <select class="select--locale" onchange="this.form.submit()" name="system[locale]" id="system_locale">
+    <option selected="selected" value="en">English</option>
+    <option value="de">German</option>
+  </select>
+</form>
+```
