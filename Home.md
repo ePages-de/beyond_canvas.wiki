@@ -6,9 +6,9 @@ This wiki will provide you with additional information about Beyond Canvas.
 * Configuration
   * [Beyond Canvas Initializer][Beyond Canvas Initializer]
   * [Beyond Api Initializer][Beyond Api Initializer]
-  * [Locale management][Locale management]
 * Customization
   * Rails
+    * [Locale management][Locale management]
     * [Layouts][Layouts]
     * [Rails helpers][Rails helpers]
   * CSS
@@ -19,7 +19,6 @@ This wiki will provide you with additional information about Beyond Canvas.
   * [Input Fields][Input Fields]
   * [JavaScript Validations][JavaScript Validations]
 * [How-To articles][How To Articles]
-
 
 [Installation]: https://github.com/ePages-de/beyond_canvas#Installation
 

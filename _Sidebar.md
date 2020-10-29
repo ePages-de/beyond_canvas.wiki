@@ -3,9 +3,9 @@
 * **Configuration**
   * **[Beyond Canvas Initializer][Beyond Canvas Initializer]**
   * **[Beyond Api Initializer][Beyond Api Initializer]**
-  * **[Locale management][Locale management]**
 * **Customization**
   * **Rails**
+    * **[Locale management][Locale management]**
     * **[Layouts][Layouts]**
     * **[Rails helpers][Rails helpers]**
   * **CSS**
