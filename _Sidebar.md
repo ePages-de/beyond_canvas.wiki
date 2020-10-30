@@ -7,6 +7,7 @@
   * **Rails**
     * **[Locale management][Locale management]**
     * **[Layouts][Layouts]**
+    * **[Mailers][Mailers]**
     * **[Rails helpers][Rails helpers]**
   * **CSS**
     * **[CSS Components][CSS Components]**
@@ -22,10 +23,12 @@
 
 [Beyond Canvas Initializer]: Beyond-Canvas-Initializer
 [Beyond Api Initializer]: https://github.com/ePages-de/beyond_api-ruby_client/blob/master/README.md#installation
-[Locale management]: Locale-Management
 
+[Locale management]: Locale-Management
 [Layouts]: Layouts
+[Mailers]: Mailers
 [Rails helpers]: Rails-Helpers
+
 [CSS Components]: CSS-Components
 [Style Customization]: Style-Customization
 
