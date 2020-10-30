@@ -5,7 +5,7 @@ Together with the layout, you have some partials to render the email (see exampl
 | Partial | Accepted variables |
 |-|-|
 | `beyond_canvas/mailer/text`| `&block` |
-| `beyond_canvas/mailer/text`| `locals[:url]` (the url of the button) and `locals[:text]` (the text of the button) |
+| `beyond_canvas/mailer/button`| `locals[:url]` (the url of the button) and `locals[:text]` (the text of the button) |
 
 #### Example:
 
