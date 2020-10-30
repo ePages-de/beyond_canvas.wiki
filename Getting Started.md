@@ -67,7 +67,7 @@ class ApplicationController < ActionController::Base
   protected
 
   def configure_permitted_parameters
-    beyond_canvas_parameter_sanitizer.permit(:token)
+    beyond_canvas_parameter_sanitizer.permit(:your_app_client_id, :your_app_client_secret)
   end
 end
 ```
