@@ -28,7 +28,7 @@
 
     At this point, a number of instructions will appear in the console.
 
-    The generator will install two initializer files, one for `BeyondCanvas` and the second one for `BeyondApi` (`config/initializers/beyond_canvas.rb`, `config/initializers/beyond_api.rb`). It is really important that you take a look at them to adapt all configuration options to fit your needs.
+    The generator will install two initializer files, one for `BeyondCanvas` and the second one for `BeyondApi` (`config/initializers/beyond_canvas.rb`, `config/initializers/beyond_api.rb`). It is really important that you [take a look at them](Beyond-Canvas-Initializer) to adapt all configuration options to fit your needs.
 
 1. Last but not least you need to run the database migration:
 
