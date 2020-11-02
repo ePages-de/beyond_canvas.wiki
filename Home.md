@@ -2,7 +2,7 @@ Welcome to the Beyond Canvas Wiki!
 
 This wiki will provide you with additional information about Beyond Canvas.
 
-* [Installation][Installation]
+* [Getting Started][Getting Started]
 * Configuration
   * [Beyond Canvas Initializer][Beyond Canvas Initializer]
   * [Beyond Api Initializer][Beyond Api Initializer]
@@ -21,7 +21,7 @@ This wiki will provide you with additional information about Beyond Canvas.
   * [JavaScript Validations][JavaScript Validations]
 * [How-To articles][How To Articles]
 
-[Installation]: https://github.com/ePages-de/beyond_canvas#Installation
+[Getting Started]: Getting-Started
 
 [Beyond Canvas Initializer]: Beyond-Canvas-Initializer
 [Beyond Api Initializer]: https://github.com/ePages-de/beyond_api-ruby_client/blob/master/README.md#installation
