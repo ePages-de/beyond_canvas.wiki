@@ -95,6 +95,102 @@
   ```
 </details>
 
+## Statuses
+
+<!-- status_good -->
+
+### `status_good`
+
+![status_good](images/rails_helpers/status_good.png)
+
+<details>
+  <summary>More info</summary>
+
+  #### Example:
+
+  ```ruby
+  <%= status_good 'available', class: 'status-text' %>
+  ```
+
+  ```ruby
+  <%= status_good class: 'status-text' do %>
+    available
+  <% end %>
+  ```
+</details>
+
+---
+
+<!-- status_warning -->
+
+### `status_warning`
+
+![status_warning](images/rails_helpers/status_warning.png)
+
+<details>
+  <summary>More info</summary>
+
+  #### Example:
+
+  ```ruby
+  <%= status_warning 'low stock', class: 'status-text' %>
+  ```
+
+  ```ruby
+  <%= status_warning class: 'status-text' do %>
+    low stock
+  <% end %>
+  ```
+</details>
+
+---
+
+<!-- notice_error -->
+
+### `status_danger`
+
+![status_danger](images/rails_helpers/status_danger.png)
+
+<details>
+  <summary>More info</summary>
+
+  #### Example:
+
+  ```ruby
+  <%= status_danger 'no stock', class: 'status-text' %>
+  ```
+
+  ```ruby
+  <%= status_danger class: 'status-text' do %>
+    no stock
+  <% end %>
+  ```
+</details>
+
+---
+
+<!-- status_neutral -->
+
+### `status_neutral`
+
+![status_neutral](images/rails_helpers/status_neutral.png)
+
+<details>
+  <summary>More info</summary>
+
+  #### Example:
+
+  ```ruby
+  <%= status_neutral 'draft', class: 'status-text' %>
+  ```
+
+  ```ruby
+  <%= status_neutral class: 'status-text' do %>
+    draft
+  <% end %>
+  ```
+</details>
+
 ## Other helpers
 
 <!-- logo_image_tag -->
