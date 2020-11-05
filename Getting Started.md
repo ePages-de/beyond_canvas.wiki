@@ -1,4 +1,6 @@
-## Installation
+Before you can start using Beyond Canvas, you first need to install it and get an overview of the possibilities you have when working with it.
+
+## Install the gem
 
 1. Add this line to your application's Gemfile:
 
@@ -6,59 +8,59 @@
     gem 'beyond_canvas'
     ```
 
-1. Then execute:
+1. Execute the following command:
 
     ```shell
     $ bundle install
     ```
 
-1. Next, you need to run the generator:
+1. Run the generator. The required command depends on whether you'd like to use Webpacker or Sprockets.
 
-    1. If you want to use webpacker:
+    1. Webpacker:
 
         ```shell
         $ rails generate beyond_canvas:install
         ```
 
-    1. If you want to use sprockets:
+    1. Sprockets:
 
         ```shell
         $ rails generate beyond_canvas:install --skip-webpacker
         ```
 
-    At this point, a number of instructions will appear in the console.
+    At this point, several instructions will appear in the console.
 
-    The generator will install two initializer files, one for `BeyondCanvas` and the second one for `BeyondApi` (`config/initializers/beyond_canvas.rb`, `config/initializers/beyond_api.rb`). It is really important that you [take a look at them](Beyond-Canvas-Initializer) to adapt all configuration options to fit your needs.
+    The generator will install two initializer files, one for `BeyondCanvas`(`config/initializers/beyond_canvas.rb`) and the second one for `BeyondApi` (`config/initializers/beyond_api.rb`). It is really important that you [adapt all configuration options to your needs](Beyond-Canvas-Initializer).
 
-1. Last but not least you need to run the database migration:
+1. Run the database migration:
 
     ```shell
     $ rails db:migrate
     ```
 
-1. You should restart your application after changing any configuration option, otherwise you will run into strange errors.
+1. Restart your application. Otherwise you might run into errors due to configuration settings that are not updated.
 
-## Helpers
+## Learn about helpers
 
-Beyond Canvas will create some helpers to use inside your controllers and views:
+Beyond Canvas will automatically create helpers that you can use inside your controllers and views:
 
-* For the current signed-in shop, this helper is available:
+* Use this helper to figure out the shop you are currently logged in to. 
 
     ```ruby
     current_shop
     ```
 
-* To verify if a shop is logged in, use the following helper:
+* To verify if you are logged in to a shop, use the following helper:
 
     ```ruby
     logged_in?
     ```
 
-## Strong Parameters
+## Allow strong parameters
 
-When you customize your own views, you may end up adding new attributes to forms.
+When customizing your own views, you may end up adding new attributes to forms.
 
-In case you want to permit additional parameters, you can do so using a simple before action in your `ApplicationController`:
+If you would like to allow additional parameters for these forms, you can do so by using a `before` action in your `ApplicationController`:
 
 ```ruby
 class ApplicationController < ActionController::Base
@@ -72,19 +74,19 @@ class ApplicationController < ActionController::Base
 end
 ```
 
-## Configuring views
+## Customize views
 
-We built Beyond Canvas to help you quickly develop a Beyond application. However, we don't want to be in your way when you need to customize it.
+Beyond Canvas aims to support you in quickly developing a Beyond application. That's why all its views are packaged inside the gem which allows you to easily get started. However, you still have the possibility to customize them according to your specific needs.
 
-Since Beyond Canvas is an engine, all its views are packaged inside the gem. These views will help you get started, but after some time you may want to change them. If this is the case, you just need to invoke the following generator, and it will copy all views to your application:
+To do so, you need to invoke the following generator. It will copy all views to your application:
 
 ```shell
 $ rails generate beyond_canvas:views
 ```
 
-## Configuring controllers
+## Customize controllers
 
-If the customization at the views level is not enough, you can customize each controller by following these steps:
+Besides the possibility to customize the views, you can also customize each controller by following these steps:
 
 1. Run the custom controller generator:
 
@@ -92,10 +94,10 @@ If the customization at the views level is not enough, you can customize each co
     $ rails generate beyond_canvas:controller
     ```
 
-1. Tell the router to use this controller:
+1. Use the custom controller within the router:
 
     ```ruby
     beyond_canvas_routes custom_controller: true
     ```
 
-1. Finally, change or extend the desired controller actions.
+1. Change or extend the controller actions according to your needs.

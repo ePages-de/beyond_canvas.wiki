@@ -8,7 +8,6 @@ If you'd like to make use of the Beyond Canvas form builder, add `builder: Beyon
 <% end %>
 ```
 
-
 ```ruby
 <%= form_with model: product, local: true, builder: BeyondCanvas::FormBuilder do |form| %>
   # ...
