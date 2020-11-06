@@ -1,10 +1,10 @@
 Beyond Canvas comes with different layouts you can use for your app.
 
-These are all available layouts, use cases for the respective layout, and an example image:
+These are all available layouts, use cases for the respective layout, and an example view:
 
 | Layout | Description | Use cases | Example
 |-|-|-|-|
-| `public` | <ul><li>If `site_logo` is set in the [initializer file][initializer file], the logo is displayed on the top of the card</li><li>`width: 94%; max-width: 531px;`</li></ul> | <ul><li>Views where the user is not logged in</li></ul> | [Example image](images/layouts/public.png) |
+| `public` | <ul><li>If `site_logo` is set in the [initializer file][initializer file], the logo is displayed on the top of the card</li><li>`width: 94%; max-width: 531px;`</li></ul> | <ul><li>Views where the user is not logged in</li></ul> | [Example view](images/layouts/public.png) |
 
 **Note**: Currently, only the `public` layout is available but the list will be extended in the future.
 
