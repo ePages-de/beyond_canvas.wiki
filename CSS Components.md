@@ -1,3 +1,5 @@
+When working with Beyond Canvas, you can make use of the following CSS components. Select the respective component from the list to learn more about its available classes and customizable variables.
+
 <!-- Actions -->
 
 <details>
@@ -7,7 +9,7 @@
 
   | Class | Description |
   |-|-|
-  | `actions--disabled` | Disables the available actions of the links, buttons, etc. |
+  | `actions--disabled` | Disables the available actions of the element, e.g. of links or buttons. |
 </details>
 
  <!-- Buttons -->
@@ -17,7 +19,7 @@
 
   #### Available classes
 
-  | Class | Screenshot |
+  | Class | Example |
   |-|-|
   | `button__solid--primary` | ![button__solid--primary](images/css_components/button__solid--primary.png) |
   | `button__solid--secondary` | ![button__solid--secondary](images/css_components/button__solid--secondary.png) |
@@ -39,7 +41,7 @@
   | `$button-border-radius` | `3px` |
   | `$button-box-shadow` | `true` |
 
-  > For customization of the variables see the [Style customization gide][Style Customization]
+  > For further information on the customization of variables, see the [Style Customization guide][Style Customization]
 </details>
 
 <!-- Cards -->
@@ -49,7 +51,7 @@
 
   #### Available classes
 
-  | Class | Screenshot |
+  | Class | Example |
   |-|-|
   | `card` | ![card](images/css_components/card.png) |
   | `card--padding` | ![card--padding](images/css_components/card--padding.png) |
@@ -65,7 +67,7 @@
   | `$card-separator-color` | `rgb(222, 222, 222)` |
   | `$card-title-color` | `rgb(247, 133, 96)` |
 
-  > For customization of the variables see the [Style customization gide][Style Customization]
+  > For further information on the customization of variables, see the [Style Customization guide][Style Customization]
 </details>
 
 <!-- Links -->
@@ -75,7 +77,7 @@
 
   #### Available classes
 
-  | Class | Screenshot |
+  | Class | Example |
   |-|-|
   | `link--primary` | ![link--primary](images/css_components/link--primary.png) |
   | `link--secondary` | ![link--secondary](images/css_components/link--secondary.png) |
@@ -89,7 +91,7 @@
   | `$link-secondary-color` | `rgb(128, 128, 128)` |
   | `$link-danger-color` | `rgb(191, 36, 36)` |
 
-  > For customization of the variables see the [Style customization gide][Style Customization]
+  > For further information on the customization of variables, see the [Style Customization guide][Style Customization]
 </details>
 
 <!-- Margins -->
@@ -129,7 +131,7 @@
 
   | Class | Description  |
   |-|-|
-  | `scrollbox` | Generates a scrollable box when the wrapped content's height exceeds `65vh`. Shows tops and bottom shadows that indicate the scroll level  |
+  | `scrollbox` | Generates a scrollable box for wrapped content that exceeds a height of `65vh`. In order to visually support the scroll option and direction, a shadow is displayed at the bottom respectively top of the box.  |
 </details>
 
 <!-- Texts -->
@@ -141,9 +143,9 @@
 
   | Class | Description  |
   |-|-|
-  | `text__align--left` | Aligns the wrapped text to `left` |
-  | `text__align--center` | Aligns the wrapped text to `center` |
-  | `text__align--right` | Aligns the wrapped text to `right` |
+  | `text__align--left` |  Aligns the wrapped text left |
+  | `text__align--center` | Centers the wrapped text |
+  | `text__align--right` | Aligns the wrapped text right |
 </details>
 
 <!-- Titles -->
@@ -153,7 +155,7 @@
 
   #### Available classes
 
-  | Class | Screenshot |
+  | Class | Example |
   |-|-|
   | `title` | ![title](images/css_components/title.png) |
 
@@ -163,7 +165,7 @@
   |-|-|
   | `$title-color` | `rgb(122, 118, 76)` |
 
-  > For customization of the variables see the [Style customization gide][Style Customization]
+  > For further information on the customization of variables, see the [Style Customization guide][Style Customization]
 </details>
 
 [Style Customization]: Style-Customization
