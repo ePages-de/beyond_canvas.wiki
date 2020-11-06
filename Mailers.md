@@ -1,11 +1,11 @@
-Beyond Canvas comes with a mailer layout you can use for styling your emails. It is 100% responsive and compatible with the most famous email clients.
+Beyond Canvas comes with a mailer layout you can use for styling your emails. It is responsive and compatible with the most common email clients.
 
-Together with the layout, you have some partials to render the email (see example bellow):
+The mailer layout offers various partials that can be rendered in the email (see example below):
 
 | Partial | Accepted variables |
 |-|-|
 | `beyond_canvas/mailer/text`| `&block` |
-| `beyond_canvas/mailer/button`| `locals[:url]` (the url of the button) and `locals[:text]` (the text of the button) |
+| `beyond_canvas/mailer/button`| `locals[:url]` (the URL of the button) and `locals[:text]` (the button text) |
 
 #### Example:
 
@@ -41,5 +41,5 @@ Together with the layout, you have some partials to render the email (see exampl
     <% end %>
 
     <%= render 'beyond_canvas/mailer/button', locals: { url: 'https://epages.com',
-                                                        text: 'Check our website' } %>
+                                                        text: 'Visit our website' } %>
     ```
