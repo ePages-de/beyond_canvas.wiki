@@ -8,7 +8,7 @@ Every time a page is requested, Beyond Canvas will search for a cookie called `l
 
 ## Customization
 
-Beyond Canvas will display `en` and `de` as values for the `<select>` input options if your app supports multiple locales like this:
+Let's have a look at an example to explain the customization options you have in terms of the locale management: Beyond Canvas will display `en` and `de` as values for the `<select>` input options if your app supports multiple locales like this:
 
 ```ruby
 # config/application.rb
@@ -44,7 +44,7 @@ en:
     en: English
 ```
 
-The previous configuration will generate the following `html` code:
+The above mentioned configuration will then generate the following `html` code:
 
 ```html
 <form action="/locale" accept-charset="UTF-8" method="post">
