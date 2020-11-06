@@ -1,4 +1,8 @@
-## Notices
+Beyond Canvas offer various helpers that can be used within views.
+
+## Notifications
+
+Notifications will pop up in the upper right corner of your view. Depending on the use case, they can e.g. inform the user about a success or an error that occured.
 
 <!-- notice_success -->
 
@@ -27,7 +31,7 @@
 
 <!-- notice_info -->
 
-### `notice_success`
+### `notice_info`
 
 ![notice_info](images/rails_helpers/notice_info.png)
 
@@ -96,6 +100,8 @@
 </details>
 
 ## Statuses
+
+The following helpers can be used as an indicator of the current status of e.g. products, orders, or processes.
 
 <!-- status_good -->
 
