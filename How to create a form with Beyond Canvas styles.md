@@ -1,4 +1,4 @@
-First of all, you'll need to make your controller use some of the [layouts][layouts] provided by Beyond Canvas:
+In this guide, you'll learn how to create a form that has the Beyond Cancas styles applied. To do so, you first need to make your controller use some of the [layouts][layouts] provided by Beyond Canvas:
 
 ```ruby
 class UsersController < ApplicationController
@@ -6,9 +6,9 @@ class UsersController < ApplicationController
 end
 ```
 
-> We recommend setting the `beyond_canvas/public` layout for the `ApplicationController` so all controllers inheriting from `ApplicationController` will use the same layout.
+> It is recommended to set the `beyond_canvas/public` layout for the `ApplicationController`. This way all controllers inheriting from `ApplicationController` will use the same layout.
 
-Then you are able to use a `html` structure like the following to create your form:
+Next, use an `html` structure like the following to create your form:
 
 ```ruby
 <div class="card card--padding">
@@ -26,5 +26,7 @@ Then you are able to use a `html` structure like the following to create your fo
   <% end %>
 </div>
 ```
+
+Done! That's all you need to do to apply the Beyond Canvas styles to your forms.
 
 [layouts]: Layouts
