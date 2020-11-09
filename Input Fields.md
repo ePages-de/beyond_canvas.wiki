@@ -1,6 +1,6 @@
-[`BeyondCanvas::FormBuilder`](Form-Builder)' form fields support some extended attributes to facilitate the creation of forms. These custom attributes and custom data attributes can be combined with other regular attributes, such us `class`.
+The form fiels of the [`BeyondCanvas::FormBuilder`](Form-Builder) support some extended attributes to facilitate the creation of forms. These custom attributes and custom data attributes can be combined with other regular attributes, such us `class`.
 
-Here you can find a list of all input fields that are included in Beyond Canvas and the extended custom attributes or custom data attributes they support:
+Here, you can find a list of all input fields that are included in Beyond Canvas and the extended custom attributes or custom data attributes they support:
 
 <!-- check_box -->
 
@@ -17,8 +17,8 @@ Here you can find a list of all input fields that are included in Beyond Canvas 
 
   | Custom attribute | Description | Default |
   |-|-|-|
-  | `label` | Used for displaying the attribute name. Shown above the input field itself. | [Humanized](https://apidock.com/rails/String/humanize) field attribute name |
-  | `hint` | Used for displaying extra information for the input field (e.g. Max size of a file). Displayed below the input field itself. | `nil` |
+  | `label` | The label of the checkbox. Shown next to the checkbox. | [Humanized](https://apidock.com/rails/String/humanize) field attribute name |
+  | `hint` | A hint that can be used for additional information related to the checkbox (e.g. the consequences of an activated checkbox). Displayed below the checkbox. | `nil` |
 
   #### Code example:
 
@@ -42,8 +42,8 @@ Here you can find a list of all input fields that are included in Beyond Canvas 
 
   | Custom attribute | Description | Default |
   |-|-|-|
-  | `label` | Used for displaying the attribute name. Shown above the input field itself. | [Humanized](https://apidock.com/rails/String/humanize) field attribute name |
-  | `hint` | Used for displaying extra information for the input field (e.g. Max size of a file). Displayed below the input field itself. | `nil` |
+  | `label` | The label of the email field. Shown above the field. | [Humanized](https://apidock.com/rails/String/humanize) field attribute name |
+  | `hint` | A hint that can be used for additional information related to the field (e.g. length restrictions). Displayed below the field. | `nil` |
 
   #### Code example:
 
@@ -67,8 +67,8 @@ Here you can find a list of all input fields that are included in Beyond Canvas 
 
   | Custom attribute | Description | Default |
   |-|-|-|
-  | `label` | Used for displaying the attribute name. Shown above the input field itself. | [Humanized](https://apidock.com/rails/String/humanize) field attribute name |
-  | `hint` | Used for displaying extra information for the input field (e.g. Max size of a file). Displayed below the input field itself. | `nil` |
+  | `label` | The label of the file field. Shown above the field. | [Humanized](https://apidock.com/rails/String/humanize) field attribute name |
+  | `hint` | A hint that can be used for additional information related to the field (e.g. size restrictions). Displayed below the field. | `nil` |
   | `button_text` | The text displayed on the button. | `'Choose file'` |
   | `no_file_text` | The text displayed if no file is selected. | `'No file chosen'` |
   | `multiple_selection_text` | The text displayed if multiple files are selected. `{count}` is replaced by the number of selected files. | `'{count} files selected'` |
@@ -95,8 +95,8 @@ Here you can find a list of all input fields that are included in Beyond Canvas 
 
   | Custom attribute | Description | Default |
   |-|-|-|
-  | `label` | Used for displaying the attribute name. Shown above the input field itself. | [Humanized](https://apidock.com/rails/String/humanize) field attribute name |
-  | `hint` | Used for displaying extra information for the input field (e.g. Max size of a file). Displayed below the input field itself. | `nil` |
+  | `label` | The label of the field. Shown above the field. | [Humanized](https://apidock.com/rails/String/humanize) field attribute name |
+  | `hint` | A hint that can be used for additional information related to the field. Displayed below the field. | `nil` |
 
   #### Code example:
 
@@ -120,8 +120,8 @@ Here you can find a list of all input fields that are included in Beyond Canvas 
 
   | Custom attribute | Description | Default |
   |-|-|-|
-  | `label` | Used for displaying the attribute name. Shown above the input field itself. | [Humanized](https://apidock.com/rails/String/humanize) field attribute name |
-  | `hint` | Used for displaying extra information for the input field (e.g. Max size of a file). Displayed below the input field itself. | `nil` |
+  | `label` | The label of the password field. Shown above the field. | [Humanized](https://apidock.com/rails/String/humanize) field attribute name |
+  | `hint` | A hint that can be used for additional information related to the field (e.g. length restrictions). Displayed below the field. | `nil` |
 
   #### Code example:
 
@@ -145,8 +145,8 @@ Here you can find a list of all input fields that are included in Beyond Canvas 
 
   | Custom attribute | Description | Default |
   |-|-|-|
-  | `label` | Used for displaying the attribute name. Shown above the input field itself. | [Humanized](https://apidock.com/rails/String/humanize) field attribute name |
-  | `hint` | Used for displaying extra information for the input field (e.g. Max size of a file). Displayed below the input field itself. | `nil` |
+  | `label` | The label of the radio button. Shown next to the button. | [Humanized](https://apidock.com/rails/String/humanize) field attribute name |
+  | `hint` | A hint that can be used for additional information related to the radio button (e.g. the consequences of the selection). Displayed below the button. | `nil` |
 
   #### Code example:
 
@@ -172,8 +172,8 @@ Here you can find a list of all input fields that are included in Beyond Canvas 
 
   | Custom attribute | Description | Default |
   |-|-|-|
-  | `label` | Used for displaying the attribute name. Shown above the input field itself. | [Humanized](https://apidock.com/rails/String/humanize) field attribute name |
-  | `hint` | Used for displaying extra information for the input field (e.g. Max size of a file). Displayed below the input field itself. | `nil` |
+  | `label` | The label of the text field. Shown above the field. | [Humanized](https://apidock.com/rails/String/humanize) field attribute name |
+  | `hint` | A hint that can be used for additional information related to the text field (e.g. length restrictions). Displayed below the field. | `nil` |
 
   #### Code example:
 
@@ -197,8 +197,8 @@ Here you can find a list of all input fields that are included in Beyond Canvas 
 
   | Custom attribute | Description | Default |
   |-|-|-|
-  | `label` | Used for displaying the attribute name. Shown above the input field itself. | [Humanized](https://apidock.com/rails/String/humanize) field attribute name |
-  | `hint` | Used for displaying extra information for the input field (e.g. Max size of a file). Displayed below the input field itself. | `nil` |
+  | `label` | The label of the selection field. Shown above the field. | [Humanized](https://apidock.com/rails/String/humanize) field attribute name |
+  | `hint` | A hint that can be used for additional information related to the selection field (e.g. the consequences of the selection). Displayed below the field. | `nil` |
 
   #### Code example:
 
