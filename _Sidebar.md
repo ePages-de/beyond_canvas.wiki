@@ -17,7 +17,6 @@
   * **[Input Fields][Input Fields]**
   * **[JavaScript Validations][JavaScript Validations]**
 * **[How-to articles][How To Articles]**
-  * **[How to create a form with Beyond Canvas styles][How to create a form with Beyond Canvas styles]**
 
 [Home]: Home
 [Getting Started]: Getting-Started
@@ -38,4 +37,3 @@
 [JavaScript Validations]: JavaScript-Validations
 
 [How To Articles]: How-To-Articles
-[How to create a form with Beyond Canvas styles]: How-to-create-a-form-with-Beyond-Canvas-styles
