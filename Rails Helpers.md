@@ -155,7 +155,7 @@ The following helpers can be used as an indicator of the current status of e.g. 
 
 ### `status_danger`
 
-![status_danger](images/rails_helpers/status_danger.png)
+![status_danger](images/rails_helpers/status_danger_new.png)
 
 <details>
   <summary>More info</summary>
@@ -163,12 +163,12 @@ The following helpers can be used as an indicator of the current status of e.g. 
   #### Example:
 
   ```ruby
-  <%= status_danger 'no stock', class: 'status-text' %>
+  <%= status_danger 'out of stock', class: 'status-text' %>
   ```
 
   ```ruby
   <%= status_danger class: 'status-text' do %>
-    no stock
+    out of stock
   <% end %>
   ```
 </details>
