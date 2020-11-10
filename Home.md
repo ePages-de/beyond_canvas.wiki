@@ -19,7 +19,7 @@ This wiki will provide you with additional information about Beyond Canvas.
   * [Form Builder][Form Builder]
   * [Input Fields][Input Fields]
   * [JavaScript Validations][JavaScript Validations]
-* [How-to articles][How to Articles]
+* How to Articles
   * [How to create a form with Beyond Canvas styles][How to create a form with Beyond Canvas styles]
 
 [Getting Started]: Getting-Started
