@@ -2,7 +2,7 @@
 * **[Getting Started][Getting Started]**
 * **Configuration**
   * **[Beyond Canvas Initializer][Beyond Canvas Initializer]**
-  * **[Beyond Api Initializer][Beyond Api Initializer]**
+  * **[Beyond Api][Beyond Api]**
 * **Customization**
   * **Rails**
     * **[Locale management][Locale management]**
@@ -16,13 +16,14 @@
   * **[Form Builder][Form Builder]**
   * **[Input Fields][Input Fields]**
   * **[JavaScript Validations][JavaScript Validations]**
-* **[How-To articles][How To Articles]**
+* **[How-to articles][How To Articles]**
+  * **[How to create a form with Beyond Canvas styles][How to create a form with Beyond Canvas styles]**
 
 [Home]: Home
 [Getting Started]: Getting-Started
 
 [Beyond Canvas Initializer]: Beyond-Canvas-Initializer
-[Beyond Api Initializer]: https://github.com/ePages-de/beyond_api-ruby_client/blob/master/README.md#installation
+[Beyond Api]: https://github.com/ePages-de/beyond_api-ruby_client/blob/master/README.md#installation
 
 [Locale management]: Locale-Management
 [Layouts]: Layouts
@@ -37,3 +38,4 @@
 [JavaScript Validations]: JavaScript-Validations
 
 [How To Articles]: How-To-Articles
+[How to create a form with Beyond Canvas styles]: How-to-create-a-form-with-Beyond-Canvas-styles
