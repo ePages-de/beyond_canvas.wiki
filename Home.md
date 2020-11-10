@@ -1,4 +1,4 @@
-Welcome to the Beyond Canvas Wiki!
+Welcome to the Beyond Canvas wiki!
 
 This wiki will provide you with additional information about Beyond Canvas.
 

@@ -1,10 +1,10 @@
 The locale management is an _out of the box_ feature of Beyond Canvas.
 
-If you have `I18n` installed and more than one locale set in the `available_locales` attribute, the locale switch dropdown will be automatically displayed on all views using a Beyond Canvas layout.
+If you have `I18n` installed and more than one locale set in the `available_locales` attribute, a locale switch dropdown will be automatically displayed on all views using the Beyond Canvas layout.
 
 ## How it works
 
-Every time a page is requested, Beyond Canvas will search for a cookie called `locale`. If no locale is set in the cookie, Beyond Canvas will find a browser compatible locale and set it to the cookie. If a locale is set in the cookie, Beyond Canvas will use that locale to translate the app.
+Every time a page is requested, Beyond Canvas will search for a cookie called `locale`. If no locale is set in the cookie, Beyond Canvas will find a browser compatible locale and set it to the cookie. If a locale is set in the cookie, Beyond Canvas will display the app in the respective locale. If the app is not available in the required locale, the default locale configured for your app will be used.
 
 ## Customization
 
