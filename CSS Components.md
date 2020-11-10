@@ -119,7 +119,7 @@ When working with Beyond Canvas, you can make use of the following CSS component
 
   | Class | Description |
   |-|-|
-  | `markdown` | Sets markdown styles to the wrapped content, similar to GitHub markdown styles |
+  | `markdown` | Applies markdown styles (similar to the GitHub ones) to the wrapped content  |
 </details>
 
 <!-- Scrollbox -->
