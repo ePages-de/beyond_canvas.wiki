@@ -155,7 +155,7 @@ The following helpers can be used as an indicator of the current status of e.g. 
 
 ### `status_danger`
 
-![status_danger](images/rails_helpers/status_danger_new.png)
+![status_danger](images/rails_helpers/status_danger.png)
 
 <details>
   <summary>More info</summary>
