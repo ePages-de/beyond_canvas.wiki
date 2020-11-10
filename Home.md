@@ -19,13 +19,13 @@ This wiki will provide you with additional information about Beyond Canvas.
   * [Form Builder][Form Builder]
   * [Input Fields][Input Fields]
   * [JavaScript Validations][JavaScript Validations]
-* How to Articles
+* How-to articles
   * [How to create a form with Beyond Canvas styles][How to create a form with Beyond Canvas styles]
 
 [Getting Started]: Getting-Started
 
 [Beyond Canvas Initializer]: Beyond-Canvas-Initializer
-[Beyond Api Initializer]: https://github.com/ePages-de/beyond_api-ruby_client/blob/master/README.md#installation
+[Beyond Api]: https://github.com/ePages-de/beyond_api-ruby_client/blob/master/README.md#installation
 
 [Locale management]: Locale-Management
 [Layouts]: Layouts
