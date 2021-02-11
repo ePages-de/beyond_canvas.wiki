@@ -15,6 +15,8 @@ This wiki will provide you with additional information about Beyond Canvas.
   * CSS
     * [CSS Components][CSS Components]
     * [Style Customization][Style Customization]
+  * JavaScript
+    * [Modals][Modals]
 * Forms
   * [Form Builder][Form Builder]
   * [Input Fields][Input Fields]
@@ -34,6 +36,8 @@ This wiki will provide you with additional information about Beyond Canvas.
 
 [CSS Components]: CSS-Components
 [Style Customization]: Style-Customization
+
+[Modals]: Modals
 
 [Form Builder]: Form-Builder
 [Input Fields]: Input-Fields
