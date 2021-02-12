@@ -24,7 +24,7 @@ Beyond Canvas modals are designed to make their implementation as easy as possib
         <span class="modal__close" data-dismiss="modal"></span> <!-- This generates an `x` placed in the top right corner -->
       </div>
       <div class="modal__body">
-        <!—Your modal content goes here -->
+        <!—- Your modal content goes here -->
       </div>
       <div class="modal__footer">
         <button type="button" class="button__solid--secondary" data-dismiss="modal">Close</button>
