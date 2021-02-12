@@ -7,7 +7,7 @@ Beyond Canvas modals are designed to make their implementation as easy as possib
 * Clicking on the modal backdrop area will not close the modal. Thus, be sure to include a button (`<button>`), link (`<a>`), or similar with a `data-dismiss="modal"` attribute in order to enable users to dismiss the modal.
 * Beyond Canvas only supports one modal at a time.
 
-> Modals use `position: fixed`, which can sometimes be a bit particular about its rendering. Whenever possible, place your modal HTML in a top-level position to avoid potential interference with other elements.
+> Modals use `position: fixed`, which can sometimes cause issues in terms of rendering. Whenever possible, place your modal HTML in a top-level position to avoid potential interference with other elements.
 
 #### Example:
 
