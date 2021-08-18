@@ -218,3 +218,30 @@ The following helpers can be used as an indicator of the current status of e.g. 
   <%= logo_image_tag 'logo.png' %>
   ```
 </details>
+
+---
+
+<!-- steps_list -->
+
+### `steps_list`
+
+![steps_list](images/rails_helpers/steps_list.png)
+
+<details>
+  <summary>More info</summary>
+
+  #### Example:
+
+  ```ruby
+  <%= step_list 'This is how to create a custom app:', [
+    {
+      headline: 'Test shop',
+      description: 'Get your free <href="https://signup.beyondshop.cloud/" class="link--primary">developer test shop</a>.'
+    },
+    {
+      headline: 'Custom app',
+      description: 'Add a custom app under Apps > Custom apps. Enter a name for your app. Select Save.'
+    }
+  ] %>
+  ```
+</details>

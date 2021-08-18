@@ -1,3 +1,5 @@
+## How it works
+
 Beyond Canvas modals are designed to make their implementation as easy as possible for you. Still, there are a few things to keep in mind when working with them:
 
 * Modals are built with HTML, CSS, and JavaScript.
@@ -33,4 +35,43 @@ Beyond Canvas modals are designed to make their implementation as easy as possib
     </div>
   </div>
 </div>
+```
+
+## Methods
+
+### `.showModal()`
+
+Manually opens a modal.
+
+#### Example:
+
+```js
+$('#myModal').showModal()
+```
+
+### `.hideModal()`
+
+Manually hides a modal.
+
+#### Example:
+
+```js
+$('#myModal').hideModal()
+```
+
+## Events
+
+| Event Type | Description |
+|-|-|
+| `bc.modal.show` | This event fires immediately when the `showModal` instance method is called. If caused by a click, the clicked element is available as the relatedTarget property of the event. |
+| `bc.modal.shown` | This event is fired when the modal has been made visible to the user. |
+| `bc.modal.hide` | This event is fired immediately when the `hideModal` instance method has been called. |
+| `bc.modal.hidden` | This event is fired when the modal has finished being hidden from the user. |
+
+#### Example:
+
+```js
+$('#myModal').on('bc.modal.shown', function (e) {
+  // do something...
+})
 ```
