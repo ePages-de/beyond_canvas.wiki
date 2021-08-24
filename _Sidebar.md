@@ -3,6 +3,7 @@
 * **Configuration**
   * **[Beyond Canvas Initializer][Beyond Canvas Initializer]**
   * **[Beyond Api][Beyond Api]**
+  * **[Cockpit App][Cockpit App]**
 * **Customization**
   * **Rails**
     * **[Locale management][Locale management]**
@@ -25,6 +26,7 @@
 
 [Beyond Canvas Initializer]: Beyond-Canvas-Initializer
 [Beyond Api]: https://github.com/ePages-de/beyond_api-ruby_client/blob/master/README.md#installation
+[Cockpit App]: Cockpit-App
 
 [Locale management]: Locale-Management
 [Layouts]: Layouts
