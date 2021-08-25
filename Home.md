@@ -6,6 +6,7 @@ This wiki will provide you with additional information about Beyond Canvas.
 * Configuration
   * [Beyond Canvas Initializer][Beyond Canvas Initializer]
   * [Beyond Api][Beyond Api]
+  * [Cockpit App][Cockpit App]
 * Customization
   * Rails
     * [Locale management][Locale management]
@@ -28,6 +29,7 @@ This wiki will provide you with additional information about Beyond Canvas.
 
 [Beyond Canvas Initializer]: Beyond-Canvas-Initializer
 [Beyond Api]: https://github.com/ePages-de/beyond_api-ruby_client/blob/master/README.md#installation
+[Cockpit App]: Cockpit-App
 
 [Locale management]: Locale-Management
 [Layouts]: Layouts
