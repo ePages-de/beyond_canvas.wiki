@@ -44,7 +44,7 @@ Before you can start using Beyond Canvas, you first need to install it and get a
 
 Beyond Canvas will automatically create helpers that you can use inside your controllers and views:
 
-* Use this helper to figure out the shop you are currently logged in to. 
+* Use this helper to figure out the shop you are currently logged in to.
 
     ```ruby
     current_shop
@@ -97,7 +97,31 @@ Besides the possibility to customize the views, you can also customize each cont
 1. Use the custom controller within the router:
 
     ```ruby
-    beyond_canvas_routes custom_controller: true
+    beyond_canvas_routes controllers: { authentications: 'shops' }
     ```
 
 1. Change or extend the controller actions according to your needs.
+
+## Customize Webhooks
+
+Besides the possibility to customize the views and controllers, you can also customize the webhook listener by following these steps:
+
+1. Run the custom webhook generator:
+
+    ```shell
+    $ rails generate beyond_canvas:webhook
+    ```
+
+1. Use the custom controller within the router:
+
+    ```ruby
+    beyond_canvas_routes controllers: { webhooks: 'webhooks' }
+    ```
+
+1. Change or extend the webhook actions according to your needs.
+
+1. You can have your custom controller and webhooks in the same application.
+
+    ```ruby
+    beyond_canvas_routes controllers: { authentications: 'shops', webhooks: 'webhooks' }
+    ```
