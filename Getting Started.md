@@ -31,6 +31,11 @@ Before you can start using Beyond Canvas, you first need to install it and get a
     At this point, several instructions will appear in the console.
 
     The generator will install two initializer files, one for `BeyondCanvas`(`config/initializers/beyond_canvas.rb`) and the second one for `BeyondApi` (`config/initializers/beyond_api.rb`). It is really important that you [adapt all configuration options to your needs](Beyond-Canvas-Initializer).
+1. Add the Beyond Canvas router to the _routes.rb_ file:
+
+    ```ruby
+    beyond_canvas_routes
+    ```
 
 1. Run the database migration:
 
@@ -99,12 +104,16 @@ Besides the possibility to customize the views, you can also customize each cont
     ```ruby
     beyond_canvas_routes controllers: { authentications: 'shops' }
     ```
+    Note that you can use customer controllers and custom webhooks at the same time. In that case, the router configuration will look like this:
+    ```ruby
+    beyond_canvas_routes controllers: { authentications: 'shops', webhooks: 'webhooks' }
+    ```
 
 1. Change or extend the controller actions according to your needs.
 
-## Customize Webhooks
+## Customize webhooks
 
-Besides the possibility to customize the views and controllers, you can also customize the webhook listener by following these steps:
+When using Beyond Canvas, your app is listening to the _app.uninstalled_ event by default. If you would like your app to listen to further events or if you would like to overwrite the default, you can customize the related settings according to your needs. Here’s how:
 
 1. Run the custom webhook generator:
 
@@ -112,16 +121,14 @@ Besides the possibility to customize the views and controllers, you can also cus
     $ rails generate beyond_canvas:webhook
     ```
 
-1. Use the custom controller within the router:
+1. Use the custom webhook within the router:
 
     ```ruby
     beyond_canvas_routes controllers: { webhooks: 'webhooks' }
     ```
-
-1. Change or extend the webhook actions according to your needs.
-
-1. You can have your custom controller and webhooks in the same application.
-
+    Note that you can use customer controllers and custom webhooks at the same time. In that case, the router configuration will look like this:
     ```ruby
     beyond_canvas_routes controllers: { authentications: 'shops', webhooks: 'webhooks' }
     ```
+
+1. Change or extend the webhook actions according to your needs.
