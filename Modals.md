@@ -25,9 +25,11 @@ Beyond Canvas modals are designed to make their implementation as easy as possib
         <h4 class="modal__title">Modal title</h4>
         <span class="modal__close" data-dismiss="modal"></span> <!-- This generates an `x` placed in the top right corner -->
       </div>
-      <div class="modal__body">
-        <!-- Your modal content goes here -->
-      </div>
+      <scroll-shadow>
+        <div class="modal__body">
+          <!-- Your modal content goes here -->
+        </div>
+      </scroll-shadow>
       <div class="modal__footer">
         <button type="button" class="button__solid--secondary" data-dismiss="modal">Close</button>
         <button type="button" class="button__solid--primary">Save changes</button>
