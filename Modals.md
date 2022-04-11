@@ -5,7 +5,7 @@ Beyond Canvas modals are designed to make their implementation as easy as possib
 * Modals are built with HTML, CSS, and JavaScript.
 * They are displayed overtop of all other elements of the page.
 * If a modal is present, the scroll functionality will be automatically removed for the `<body>`.
-* If the modal itself has a large `.modal__body`, a scrolling functionality will be automatically enabled for the modal.
+* Remember to add the `<scroll-shadow>` tag: If the modal itself has a large `.modal__body`, a scrolling functionality will be automatically enabled for the modal.
 * Clicking on the modal backdrop area will not close the modal. Thus, be sure to include a button (`<button>`), link (`<a>`), or similar with a `data-dismiss="modal"` attribute in order to enable users to dismiss the modal.
 * Beyond Canvas only supports one modal at a time.
 
